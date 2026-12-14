@@ -1,0 +1,8 @@
+node_modules/
+.cache/
+out/
+public/mix.wav
+src/timing.json
+.venv/
+__pycache__/
+.env

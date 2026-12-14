@@ -1,0 +1,204 @@
+{
+  "title": "Why Uber Doesn't Always Send You the Nearest Driver.",
+  "voice": "af_heart",
+  "speed": 1.02,
+  "cues": [
+    {
+      "id": "show",
+      "say": "The concert ends. You open Uber.",
+      "gap": 6
+    },
+    {
+      "id": "gold",
+      "say": "The nearest car, in gold, is two minutes away.",
+      "gap": 5
+    },
+    {
+      "id": "blue",
+      "say": "Why offer your ride to the blue car, three minutes away?",
+      "gap": 13
+    },
+    {
+      "id": "rewind",
+      "say": "Let's rewind.",
+      "gap": 7
+    },
+    {
+      "id": "gps",
+      "say": "Your phone estimates its position by timing signals from GPS satellites.",
+      "gap": 5
+    },
+    {
+      "id": "bounce",
+      "say": "Reflections off buildings can put you across the street.",
+      "gap": 6
+    },
+    {
+      "id": "snap",
+      "say": "You drag the pin back to the arena.",
+      "gap": 8,
+      "sfx": "tick",
+      "at": 0.84
+    },
+    {
+      "id": "grid",
+      "say": "Uber's H three index groups locations into cells, mostly hexagons.",
+      "gap": 5,
+      "caption": "Uber's H3 index groups locations into cells, mostly hexagons."
+    },
+    {
+      "id": "cells",
+      "say": "Each has an address for counting nearby drivers and requests.",
+      "gap": 6
+    },
+    {
+      "id": "surge",
+      "say": "As fans pour out, demand can outstrip supply. That's when surge pricing can kick in.",
+      "gap": 5
+    },
+    {
+      "id": "balance",
+      "say": "Higher prices can attract more drivers, while some fans wait.",
+      "gap": 7
+    },
+    {
+      "id": "tap",
+      "say": "You accept the price and tap request.",
+      "gap": 9,
+      "sfx": "tap",
+      "at": 0.73
+    },
+    {
+      "id": "route",
+      "say": "How soon could each driver reach you?",
+      "gap": 4
+    },
+    {
+      "id": "pings",
+      "say": "Uber maps drivers' GPS updates onto roads,",
+      "gap": 4
+    },
+    {
+      "id": "measure",
+      "say": "revealing how long each stretch took to drive.",
+      "gap": 5
+    },
+    {
+      "id": "forecast",
+      "say": "But look ahead. Traffic's backing up.",
+      "gap": 6
+    },
+    {
+      "id": "model",
+      "say": "To forecast travel times, Uber's Deep E T T uses a Transformer.",
+      "gap": 5,
+      "caption": "To forecast travel times, Uber's DeepETT uses a Transformer."
+    },
+    {
+      "id": "weigh",
+      "say": "The model learns to weigh live traffic, historical patterns, and conditions on connected roads.",
+      "gap": 5,
+      "caption": "The model learns to weigh live traffic,\nhistorical patterns, and conditions on connected roads."
+    },
+    {
+      "id": "jam",
+      "say": "A sudden slowdown can outweigh the usual Friday rush.",
+      "gap": 5
+    },
+    {
+      "id": "sum",
+      "say": "Routing adds the predicted times along a path for an initial estimate.",
+      "gap": 7
+    },
+    {
+      "id": "fast",
+      "say": "Gold really is faster. Here's the catch.",
+      "gap": 9
+    },
+    {
+      "id": "leo",
+      "say": "Leo requests a ride around the corner.",
+      "gap": 5,
+      "sfx": "send",
+      "at": 0.06
+    },
+    {
+      "id": "batch",
+      "say": "Uber can wait a few seconds to match nearby requests in batches.",
+      "gap": 5
+    },
+    {
+      "id": "graph",
+      "say": "Picture a graph linking each driver to each rider.",
+      "gap": 4
+    },
+    {
+      "id": "weights",
+      "say": "Label each line with a pickup time.",
+      "gap": 6
+    },
+    {
+      "id": "puzzle",
+      "say": "The puzzle? Pick one line per driver and rider, with the shortest combined wait.",
+      "gap": 10
+    },
+    {
+      "id": "first",
+      "say": "Say you get gold. You wait two minutes.",
+      "gap": 4
+    },
+    {
+      "id": "long",
+      "say": "Blue takes seven to reach Leo. That's nine minutes total.",
+      "gap": 11
+    },
+    {
+      "id": "switch",
+      "say": "Swap them. Blue reaches you in three.",
+      "gap": 4
+    },
+    {
+      "id": "short",
+      "say": "Gold gets to Leo in one.",
+      "gap": 5
+    },
+    {
+      "id": "four",
+      "say": "Four minutes total. You wait one extra minute. Leo saves six.",
+      "gap": 8
+    },
+    {
+      "id": "aim",
+      "say": "The average wait drops from four and a half minutes to two.",
+      "gap": 5
+    },
+    {
+      "id": "accept",
+      "say": "Your driver accepts.",
+      "gap": 6,
+      "sfx": "save",
+      "at": 0.63
+    },
+    {
+      "id": "sync",
+      "say": "Across servers, Uber needs consistent records of your trip and your driver.",
+      "gap": 4
+    },
+    {
+      "id": "commit",
+      "say": "One database transaction can update both, or neither.",
+      "gap": 7
+    },
+    {
+      "id": "end",
+      "say": "Three minutes later, blue pulls up.",
+      "gap": 6
+    },
+    {
+      "id": "answer",
+      "say": "Your extra minute saved five minutes between you.",
+      "gap": 26
+    }
+  ],
+  "score": true
+}

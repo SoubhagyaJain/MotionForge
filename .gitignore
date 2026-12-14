@@ -25,8 +25,9 @@ Thumbs.db
 *.wav
 *.zip
 
-# Full movies ship via Releases. Reference media stays on the editor's machine.
+# Masters ship via Releases. Keep only the smaller web copy for the README player.
 *.mp4
+!/docs/nearest-driver/nearest-driver.mp4
 *.mov
 *.webm
 /analysis/*.csv

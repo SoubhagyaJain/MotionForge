@@ -1,0 +1,147 @@
+WEBVTT
+
+00:00.133 --> 00:02.167
+The concert ends. You open Uber.
+
+00:02.367 --> 00:04.967
+The nearest car, in gold,
+is two minutes away.
+
+00:05.133 --> 00:08.000
+Why offer your ride to the blue car,
+three minutes away?
+
+00:08.433 --> 00:09.500
+Let's rewind.
+
+00:09.733 --> 00:14.533
+Your phone estimates its position
+by timing signals from GPS satellites.
+
+00:14.700 --> 00:17.600
+Reflections off buildings
+can put you across the street.
+
+00:17.800 --> 00:19.667
+You drag the pin back to the arena.
+
+00:19.933 --> 00:24.767
+Uber's H3 index groups locations
+into cells, mostly hexagons.
+
+00:24.933 --> 00:28.267
+Each has an address for counting
+nearby drivers and requests.
+
+00:28.467 --> 00:31.500
+As fans pour out,
+demand can outstrip supply.
+
+00:31.500 --> 00:33.767
+That's when surge pricing can kick in.
+
+00:33.933 --> 00:37.567
+Higher prices can attract more drivers,
+while some fans wait.
+
+00:37.800 --> 00:39.833
+You accept the price and tap request.
+
+00:40.133 --> 00:42.100
+How soon could each driver reach you?
+
+00:42.233 --> 00:45.300
+Uber maps drivers' GPS updates
+onto roads,
+
+00:45.433 --> 00:47.833
+revealing how long each stretch
+took to drive.
+
+00:48.000 --> 00:50.200
+But look ahead. Traffic's backing up.
+
+00:50.400 --> 00:54.767
+To forecast travel times,
+Uber's DeepETT uses a Transformer.
+
+00:54.933 --> 00:57.100
+The model learns to weigh live traffic,
+
+00:57.100 --> 01:00.633
+historical patterns,
+and conditions on connected roads.
+
+01:00.800 --> 01:03.900
+A sudden slowdown can outweigh
+the usual Friday rush.
+
+01:04.067 --> 01:08.300
+Routing adds the predicted times
+along a path for an initial estimate.
+
+01:08.533 --> 01:10.900
+Gold really is faster. Here's the catch.
+
+01:11.200 --> 01:13.367
+Leo requests a ride around the corner.
+
+01:13.533 --> 01:17.433
+Uber can wait a few seconds
+to match nearby requests in batches.
+
+01:17.600 --> 01:20.467
+Picture a graph linking each driver
+to each rider.
+
+01:20.600 --> 01:22.633
+Label each line with a pickup time.
+
+01:22.833 --> 01:25.667
+The puzzle? Pick one line
+per driver and rider,
+
+01:25.667 --> 01:27.467
+with the shortest combined wait.
+
+01:27.800 --> 01:30.000
+Say you get gold. You wait two minutes.
+
+01:30.133 --> 01:33.400
+Blue takes seven to reach Leo.
+That's nine minutes total.
+
+01:33.767 --> 01:35.767
+Swap them. Blue reaches you in three.
+
+01:35.900 --> 01:37.467
+Gold gets to Leo in one.
+
+01:37.633 --> 01:40.233
+Four minutes total.
+You wait one extra minute.
+
+01:40.233 --> 01:41.600
+Leo saves six.
+
+01:41.867 --> 01:44.933
+The average wait drops
+from four and a half minutes to two.
+
+01:45.100 --> 01:46.400
+Your driver accepts.
+
+01:46.600 --> 01:50.900
+Across servers, Uber needs consistent
+records of your trip and your driver.
+
+01:51.033 --> 01:54.233
+One database transaction
+can update both, or neither.
+
+01:54.467 --> 01:56.367
+Three minutes later, blue pulls up.
+
+01:56.567 --> 01:59.133
+Your extra minute saved
+five minutes between you.
