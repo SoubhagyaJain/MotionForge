@@ -2,5 +2,6 @@
 *.gif binary
 *.png binary
 *.jpg binary
+*.mp4 binary
 *.woff2 binary
 *.srt whitespace=-blank-at-eof

@@ -12,6 +12,16 @@ The demo follows one album cover through three visits to a music app. A Three.js
 
 **49 seconds** · 1080 × 1920 · 30 fps · 18 narration cues · Synthetic English voice
 
+## Why Uber Doesn't Always Send You the Nearest Driver
+
+[![A gold car is two minutes away, but the blue car three minutes away gets the ride. Watch the Uber matching explainer.](docs/nearest-driver/poster.jpg)](https://soubhagyajain.github.io/MotionForge/nearest-driver/)
+
+**[▶ Watch with sound and captions](https://soubhagyajain.github.io/MotionForge/nearest-driver/)** · [MP4](docs/nearest-driver/nearest-driver.mp4) · [English captions](demo/nearest-driver/captions.srt) · [Editable project](demo/nearest-driver/)
+
+The concert ends. Your closest driver is two minutes away. Why would Uber offer your ride to someone three minutes away? Follow one request through a 3D city and see how a second rider around the corner changes the math.
+
+This two-minute widescreen demo uses Three.js and React Three Fiber. The [storyboard and sources](demo/nearest-driver/board.md) explain which details come from Uber's engineering publications and which numbers illustrate the example.
+
 ## Install
 
 You need **Node.js 20+** with npm, [uv](https://docs.astral.sh/uv/getting-started/installation/), [FFmpeg and ffprobe](https://ffmpeg.org/download.html), and a plugin-capable Codex or Claude Code CLI on your PATH.
