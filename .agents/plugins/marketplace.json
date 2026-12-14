@@ -1,0 +1,20 @@
+{
+  "name": "motionforge-local",
+  "interface": {
+    "displayName": "MotionForge Studio"
+  },
+  "plugins": [
+    {
+      "name": "motionforge",
+      "source": {
+        "source": "local",
+        "path": "./plugins/motionforge"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

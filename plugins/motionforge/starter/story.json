@@ -1,0 +1,30 @@
+{
+  "title": "A library hold",
+  "voice": "af_heart",
+  "speed": 1.05,
+  "cues": [
+    {
+      "id": "hook",
+      "say": "What happens when two readers reserve the same book?"
+    },
+    {
+      "id": "queue",
+      "say": "The library puts both requests in line. Mia asked first, then Leo.",
+      "sfx": "tap",
+      "at": 0.29
+    },
+    {
+      "id": "notify",
+      "say": "When the book comes back, Mia gets a pickup notice.",
+      "sfx": "send",
+      "at": 0.5
+    },
+    {
+      "id": "pass",
+      "say": "If her hold expires, the book goes to Leo next.",
+      "sfx": "save",
+      "at": 0.69,
+      "gap": 30
+    }
+  ]
+}

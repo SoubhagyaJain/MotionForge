@@ -1,0 +1,176 @@
+{
+  "frames": 1474,
+  "fps": 30,
+  "cues": [
+    {
+      "id": "hook",
+      "say": "Why does album art load faster the second time?",
+      "gap": 9,
+      "start": 4,
+      "speech": 75,
+      "duration": 84
+    },
+    {
+      "id": "open",
+      "say": "Say you open this song for the very first time.",
+      "sfx": "tap",
+      "at": 0.22,
+      "gap": 5,
+      "start": 88,
+      "speech": 67,
+      "duration": 72
+    },
+    {
+      "id": "look",
+      "say": "Your music app needs the cover. So it checks a little storage space on your phone,",
+      "gap": 1,
+      "start": 160,
+      "speech": 126,
+      "duration": 127
+    },
+    {
+      "id": "cache",
+      "say": "called a cache.",
+      "sfx": "tick",
+      "at": 0.38,
+      "gap": 8,
+      "start": 287,
+      "speech": 28,
+      "duration": 36
+    },
+    {
+      "id": "miss",
+      "say": "It's empty. That's a cache miss.",
+      "sfx": "low",
+      "at": 0.16,
+      "gap": 7,
+      "start": 323,
+      "speech": 52,
+      "duration": 59
+    },
+    {
+      "id": "get",
+      "say": "The app asks the server for the picture.",
+      "sfx": "send",
+      "at": 0.35,
+      "gap": 5,
+      "start": 382,
+      "speech": 60,
+      "duration": 65
+    },
+    {
+      "id": "return",
+      "say": "Back comes the cover, along with a simple instruction.",
+      "sfx": "tick",
+      "at": 0.24,
+      "gap": 5,
+      "start": 447,
+      "speech": 82,
+      "duration": 87
+    },
+    {
+      "id": "save",
+      "say": "Keep this copy fresh for five minutes.",
+      "sfx": "save",
+      "at": 0.18,
+      "gap": 11,
+      "start": 534,
+      "speech": 60,
+      "duration": 71
+    },
+    {
+      "id": "again",
+      "say": "A minute later, you open the same song.",
+      "sfx": "tap",
+      "at": 0.58,
+      "gap": 5,
+      "start": 605,
+      "speech": 62,
+      "duration": 67
+    },
+    {
+      "id": "fresh",
+      "say": "This time, the cache has a fresh copy.",
+      "gap": 5,
+      "start": 672,
+      "speech": 63,
+      "duration": 68
+    },
+    {
+      "id": "hit",
+      "say": "That's a cache hit.",
+      "sfx": "save",
+      "at": 0.34,
+      "gap": 5,
+      "start": 740,
+      "speech": 34,
+      "duration": 39
+    },
+    {
+      "id": "local",
+      "say": "The picture appears without a single request to the server.",
+      "gap": 10,
+      "start": 779,
+      "speech": 93,
+      "duration": 103
+    },
+    {
+      "id": "late",
+      "say": "Now jump to minute six.",
+      "sfx": "tap",
+      "at": 0.35,
+      "gap": 5,
+      "start": 882,
+      "speech": 44,
+      "duration": 49
+    },
+    {
+      "id": "stale",
+      "say": "The picture's still there, but the copy is stale.",
+      "sfx": "low",
+      "at": 0.78,
+      "gap": 5,
+      "start": 931,
+      "speech": 75,
+      "duration": 80
+    },
+    {
+      "id": "check",
+      "say": "So the app sends the server a tiny tag that identifies the version it saved.",
+      "sfx": "send",
+      "at": 0.35,
+      "gap": 5,
+      "start": 1011,
+      "speech": 134,
+      "duration": 139
+    },
+    {
+      "id": "same",
+      "say": "If the image hasn't changed, the server replies with a three oh four.",
+      "gap": 6,
+      "start": 1150,
+      "speech": 116,
+      "duration": 122
+    },
+    {
+      "id": "reuse",
+      "say": "That means, use the copy you already have.",
+      "sfx": "save",
+      "at": 0.36,
+      "gap": 5,
+      "start": 1272,
+      "speech": 68,
+      "duration": 73
+    },
+    {
+      "id": "end",
+      "say": "One picture. Three visits. And just one full download.",
+      "sfx": "tick",
+      "at": 0.61,
+      "gap": 32,
+      "start": 1345,
+      "speech": 97,
+      "duration": 129
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "motionforge",
+  "version": "1.0.1",
+  "description": "Create narrated animated explainers with Remotion, custom UI, SVG and Three.js. Render locally and compare the result against a reference.",
+  "author": {
+    "name": "MotionForge"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "MotionForge",
+        "shortDescription": "Create animated explainers",
+        "longDescription": "Create narrated animated explainers with Remotion, custom UI, SVG and Three.js. Render locally and compare the result against a reference.",
+        "category": "Creativity",
+        "capabilities": [],
+        "defaultPrompt": [
+          "Create a professional animated explainer video about how caching works."
+        ],
+        "composerIcon": "./assets/icon.svg",
+        "logo": "./assets/icon.svg"
+      }
+    }
+  }
+}

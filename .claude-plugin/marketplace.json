@@ -1,0 +1,15 @@
+{
+  "name": "motionforge-local",
+  "metadata": {"description": "Local motion design and narrated Remotion films for coding agents."},
+  "owner": {
+    "name": "MotionForge"
+  },
+  "plugins": [
+    {
+      "name": "motionforge",
+      "source": "./plugins/motionforge",
+      "description": "Create narrated animated explainers with Remotion, custom UI, SVG and Three.js. Render locally and compare the result against a reference.",
+      "version": "1.0.1"
+    }
+  ]
+}

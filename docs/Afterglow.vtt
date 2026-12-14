@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00.133 --> 00:02.633
+Why does album art load
+faster the second time?
+
+00:02.933 --> 00:05.167
+Say you open this song
+for the very first time.
+
+00:05.333 --> 00:09.533
+Your music app needs the cover. So it
+checks a little storage space on your phone,
+
+00:09.567 --> 00:10.500
+called a cache.
+
+00:10.767 --> 00:12.500
+It's empty. That's a cache miss.
+
+00:12.733 --> 00:14.733
+The app asks the server for the picture.
+
+00:14.900 --> 00:17.633
+Back comes the cover, along
+with a simple instruction.
+
+00:17.800 --> 00:19.800
+Keep this copy fresh for five minutes.
+
+00:20.167 --> 00:22.233
+A minute later, you open the same song.
+
+00:22.400 --> 00:24.500
+This time, the cache has a fresh copy.
+
+00:24.667 --> 00:25.800
+That's a cache hit.
+
+00:25.967 --> 00:29.067
+The picture appears without a
+single request to the server.
+
+00:29.400 --> 00:30.867
+Now jump to minute six.
+
+00:31.033 --> 00:33.533
+The picture's still there,
+but the copy is stale.
+
+00:33.700 --> 00:38.167
+So the app sends the server a tiny tag
+that identifies the version it saved.
+
+00:38.333 --> 00:42.200
+If the image hasn't changed, the
+server replies with a three oh four.
+
+00:42.400 --> 00:44.667
+That means, use the copy you already have.
+
+00:44.833 --> 00:48.067
+One picture. Three visits.
+And just one full download.

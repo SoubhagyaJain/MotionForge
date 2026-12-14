@@ -1,0 +1,8 @@
+{
+  "name": "motionforge",
+  "version": "1.0.1",
+  "description": "Create narrated animated explainers with Remotion, custom UI, SVG and Three.js. Render locally and compare the result against a reference.",
+  "author": {
+    "name": "MotionForge"
+  }
+}

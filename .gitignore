@@ -1,0 +1,35 @@
+# Local build and review work
+/.work/
+/dist/
+/my-film/
+/afterglow/
+node_modules/
+__pycache__/
+*.py[cod]
+.cache/
+.venv/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+*.tsbuildinfo
+.env
+.env.*
+.npmrc
+*.pem
+*.p12
+*.key
+*.onnx
+*.bin
+*.npy
+*.wav
+*.zip
+
+# Full movies ship via Releases. Reference media stays on the editor's machine.
+*.mp4
+*.mov
+*.webm
+/analysis/*.csv
+/analysis/*.jpg
+/analysis/local/
+/demo/conveyor/qa/transition.png

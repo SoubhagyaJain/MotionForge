@@ -1,0 +1,14 @@
+1
+00:00:00,133 --> 00:00:01,500
+What moves this book?
+
+2
+00:00:01,900 --> 00:00:04,433
+A motor turns the roller,
+pulling the belt.
+
+3
+00:00:04,833 --> 00:00:07,033
+Friction carries the book
+along with it.
+

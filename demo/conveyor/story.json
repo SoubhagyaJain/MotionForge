@@ -1,0 +1,10 @@
+{
+  "title": "What moves this book?",
+  "voice": "af_heart",
+  "speed": 0.89,
+  "cues": [
+    {"id": "question", "say": "What moves this book?", "gap": 12},
+    {"id": "roller", "say": "A motor turns the roller, pulling the belt.", "caption": "A motor turns the roller,\npulling the belt.", "sfx": "low", "at": 0.28, "gap": 12},
+    {"id": "grip", "say": "Friction carries the book along with it.", "caption": "Friction carries the book\nalong with it.", "sfx": "tick", "at": 0.08, "gap": 29}
+  ]
+}

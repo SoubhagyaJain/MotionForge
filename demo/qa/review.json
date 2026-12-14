@@ -1,0 +1,64 @@
+{
+  "frames": 1474,
+  "boardFrames": [
+    58,
+    136,
+    250,
+    307,
+    360,
+    425,
+    506,
+    577,
+    649,
+    717,
+    764,
+    845,
+    913,
+    985,
+    1107,
+    1233,
+    1320,
+    1414
+  ],
+  "warnings": [
+    "Inspect possible long holds [[1405, 1473]]"
+  ],
+  "errors": [],
+  "comparison": {
+    "coverage": {
+      "reference": 0.2863,
+      "film": 0.3015,
+      "difference": 0.0152
+    },
+    "bright": {
+      "reference": 0.0136,
+      "film": 0.018,
+      "difference": 0.0044
+    },
+    "stillFraction": {
+      "reference": 0.4655,
+      "film": 0.5902,
+      "difference": 0.1247
+    },
+    "activeFraction": {
+      "reference": 0.0406,
+      "film": 0.0807,
+      "difference": 0.0401
+    },
+    "lufs": {
+      "reference": -19.3,
+      "film": -19.2,
+      "difference": 0.1
+    },
+    "truePeak": {
+      "reference": -3.6,
+      "film": -6.5,
+      "difference": -2.9
+    },
+    "fps": {
+      "reference": 30.0,
+      "film": 30.0,
+      "difference": 0.0
+    }
+  }
+}
